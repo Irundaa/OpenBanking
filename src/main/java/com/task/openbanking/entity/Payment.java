@@ -1,7 +1,7 @@
-package com.task.gym.openbanking.entity;
+package com.task.openbanking.entity;
 
-import com.task.gym.openbanking.enums.Currency;
-import com.task.gym.openbanking.enums.PaymentStatus;
+import com.task.openbanking.enums.Currency;
+import com.task.openbanking.enums.PaymentStatus;
 import jakarta.persistence.*;
 import lombok.*;
 

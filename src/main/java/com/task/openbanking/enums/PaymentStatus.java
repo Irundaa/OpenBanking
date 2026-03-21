@@ -1,4 +1,4 @@
-package com.task.gym.openbanking.enums;
+package com.task.openbanking.enums;
 
 public enum PaymentStatus {
   PENDING,

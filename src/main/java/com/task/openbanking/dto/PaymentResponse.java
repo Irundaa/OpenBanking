@@ -1,7 +1,7 @@
-package com.task.gym.openbanking.dto;
+package com.task.openbanking.dto;
 
 import java.util.UUID;
-import com.task.gym.openbanking.enums.PaymentStatus;
+import com.task.openbanking.enums.PaymentStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
