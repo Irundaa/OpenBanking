@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
-          distribution: 'amazon'
+          distribution: 'corretto'
           cache: maven
       - run: mvn $MAVEN_CLI_OPTS verify -X
 
@@ -28,6 +28,6 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
-          distribution: 'amazon'
+          distribution: 'corretto'
           cache: maven
       - run: mvn test
