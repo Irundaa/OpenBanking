@@ -5,14 +5,18 @@ import com.task.openbanking.dto.PaymentRequest;
 import com.task.openbanking.dto.TransactionDto;
 import com.task.openbanking.enums.Currency;
 import com.task.openbanking.enums.Direction;
-import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.*;
-
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
 
 /**
  * Mock External Bank API.
@@ -33,7 +37,8 @@ public class MockBankController {
   }
 
   @GetMapping("/accounts/{accountId}/transactions")
-  public ResponseEntity<List<TransactionDto>> getAccountTransactions(@PathVariable String accountId) {
+  public ResponseEntity<List<TransactionDto>> getAccountTransactions(
+      @PathVariable String accountId) {
     List<TransactionDto> transactions = List.of(
         TransactionDto.builder()
             .transactionId(UUID.randomUUID().toString())

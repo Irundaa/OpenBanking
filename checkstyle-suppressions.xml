@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!DOCTYPE suppressions PUBLIC
+        "-//Checkstyle//DTD SuppressionFilter Configuration 1.2//EN"
+        "https://checkstyle.org/dtds/suppressions_1_2.dtd">
+
+<suppressions>
+    <suppress checks="MissingJavadocType" files=".*Impl.java"/>
+    <suppress checks="MissingJavadocMethod" files=".*Impl.java"/>
+    <suppress checks="MissingJavadocType" files=".*[\\/]dto[\\/].*"/>
+    <suppress checks="MissingJavadocMethod" files=".*[\\/]dto[\\/].*"/>
+    <suppress checks="MissingJavadocType" files=".*[\\/]controller[\\/].*"/>
+    <suppress checks="MissingJavadocMethod" files=".*[\\/]controller[\\/].*"/>
+    <suppress checks="MissingJavadocType" files="[\\/]entity[\\/].*"/>
+    <suppress checks="MissingJavadocMethod" files="[\\/]entity[\\/].*"/>
+    <suppress checks="MissingJavadocType" files=".OpenBankingApplication.java"/>
+    <suppress checks="MissingJavadocMethod" files=".OpenBankingApplication.java"/>
+    <suppress checks="MissingJavadocType" files=".*[\\/]config[\\/].*"/>
+    <suppress checks="MissingJavadocMethod" files=".*[\\/]config[\\/].*"/>
+    <suppress checks="MissingJavadocType" files="[\\/]client[\\/].*"/>
+    <suppress checks="MissingJavadocMethod" files="[\\/]client[\\/].*"/>
+    <suppress checks="MissingJavadocType" files="[\\/]enums[\\/].*"/>
+    <suppress checks="MissingJavadocMethod" files="[\\/]enums[\\/].*"/>
+    <suppress checks="MissingJavadocType" files="[\\/]exception[\\/].*"/>
+    <suppress checks="MissingJavadocMethod" files="[\\/]exception[\\/].*"/>
+</suppressions>

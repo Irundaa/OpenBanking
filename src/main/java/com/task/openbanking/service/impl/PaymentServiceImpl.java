@@ -29,7 +29,8 @@ public class PaymentServiceImpl implements PaymentService {
     Payment payment = paymentMapper.toEntity(paymentRequest);
     payment.setStatus(PaymentStatus.PENDING);
     payment = paymentRepository.save(payment);
-    BalanceResponse balanceResponse = externalBankingClient.getBalance(paymentRequest.getSourceIban());
+    BalanceResponse balanceResponse = externalBankingClient.getBalance(paymentRequest
+        .getSourceIban());
     if (balanceResponse.getAmount().compareTo(payment.getAmount()) < 0) {
       payment.setStatus(PaymentStatus.REJECTED);
       payment = paymentRepository.save(payment);

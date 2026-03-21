@@ -3,15 +3,14 @@ package com.task.openbanking.client;
 import com.task.openbanking.dto.BalanceResponse;
 import com.task.openbanking.dto.PaymentRequest;
 import com.task.openbanking.dto.TransactionDto;
+import java.util.List;
+import java.util.Map;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.stereotype.Component;
 import org.springframework.web.reactive.function.client.WebClient;
 import org.springframework.web.reactive.function.client.WebClientResponseException;
-
-import java.util.List;
-import java.util.Map;
 
 /**
  * Client component for interacting with the external mock banking API.
@@ -57,7 +56,8 @@ public class ExternalBankingClient {
 
   /**
    * Initiates a payment transfer through the external banking API.
-   * Catches external Bad Request responses to handle business logic rejections (e.g., insufficient funds).
+   * Catches external Bad Request responses to handle business logic rejections
+   * (e.g., insufficient funds).
    *
    * @param request the payment details containing source, target, amount, and currency
    * @return a map containing the external payment ID and the processing status

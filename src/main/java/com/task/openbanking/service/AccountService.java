@@ -1,8 +1,8 @@
 package com.task.openbanking.service;
 
-import java.util.List;
 import com.task.openbanking.dto.BalanceResponse;
 import com.task.openbanking.dto.TransactionDto;
+import java.util.List;
 
 /**
  * Service interface for account-related operations.

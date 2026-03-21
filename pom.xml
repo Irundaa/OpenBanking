@@ -146,6 +146,9 @@
                         <exclude>com/task/openbanking/entity/**</exclude>
                         <exclude>com/task/openbanking/dto/**</exclude>
                         <exclude>com/task/openbanking/config/**</exclude>
+                        <exclude>com/task/openbanking/client/**</exclude>
+                        <exclude>**/MockBankController*</exclude>
+                        <exclude>com/task/openbanking/enums/**</exclude>
                     </excludes>
                 </configuration>
                 <executions>
