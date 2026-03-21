@@ -1,9 +1,9 @@
 package com.task.openbanking.dto;
 
-import java.math.BigDecimal;
-import java.time.LocalDateTime;
 import com.task.openbanking.enums.Currency;
 import com.task.openbanking.enums.Direction;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

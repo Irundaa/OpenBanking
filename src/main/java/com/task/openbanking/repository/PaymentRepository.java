@@ -1,7 +1,7 @@
 package com.task.openbanking.repository;
 
-import java.util.UUID;
 import com.task.openbanking.entity.Payment;
+import java.util.UUID;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
