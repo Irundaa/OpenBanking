@@ -1,7 +1,7 @@
-package com.task.gym.openbanking.dto;
+package com.task.openbanking.dto;
 
 import java.math.BigDecimal;
-import com.task.gym.openbanking.enums.Currency;
+import com.task.openbanking.enums.Currency;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

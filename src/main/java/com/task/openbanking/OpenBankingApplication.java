@@ -1,4 +1,4 @@
-package com.task.gym.openbanking;
+package com.task.openbanking;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
